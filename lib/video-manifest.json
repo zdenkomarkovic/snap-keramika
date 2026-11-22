@@ -1,0 +1,79 @@
+[
+ {
+  "folder": "FOTOGRAFIJE ZA STOLOVE",
+  "file": "stolovi-promo.mp4",
+  "width": 1280,
+  "height": 720,
+  "poster": "stolovi-promo.poster.webp"
+ },
+ {
+  "folder": "FOTOGRAFIJE ZA STOLOVE",
+  "file": "sto-video.mp4",
+  "width": 720,
+  "height": 1280,
+  "poster": "sto-video.poster.webp"
+ },
+ {
+  "folder": "O NAMA",
+  "file": "promo-10s.mp4",
+  "width": 720,
+  "height": 1280,
+  "poster": "promo-10s.poster.webp"
+ },
+ {
+  "folder": "O NAMA",
+  "file": "radionica-1.mp4",
+  "width": 320,
+  "height": 568,
+  "poster": "radionica-1.poster.webp"
+ },
+ {
+  "folder": "O NAMA",
+  "file": "radionica-2.mp4",
+  "width": 320,
+  "height": 568,
+  "poster": "radionica-2.poster.webp"
+ },
+ {
+  "folder": "O NAMA",
+  "file": "radionica-3.mp4",
+  "width": 568,
+  "height": 320,
+  "poster": "radionica-3.poster.webp"
+ },
+ {
+  "folder": "O NAMA",
+  "file": "radionica-uvod.mp4",
+  "width": 720,
+  "height": 1280,
+  "poster": "radionica-uvod.poster.webp"
+ },
+ {
+  "folder": "TABLE SA NATPISIMA",
+  "file": "fasada-dugi-video.mp4",
+  "width": 720,
+  "height": 1280,
+  "poster": "fasada-dugi-video.poster.webp"
+ },
+ {
+  "folder": "TABLE SA NATPISIMA",
+  "file": "fasada-promo.mp4",
+  "width": 1024,
+  "height": 1280,
+  "poster": "fasada-promo.poster.webp"
+ },
+ {
+  "folder": "TABLE SA NATPISIMA",
+  "file": "kosancicev-venac-2.mp4",
+  "width": 1280,
+  "height": 720,
+  "poster": "kosancicev-venac-2.poster.webp"
+ },
+ {
+  "folder": "TABLE SA NATPISIMA",
+  "file": "tabla-video.mp4",
+  "width": 1280,
+  "height": 720,
+  "poster": "tabla-video.poster.webp"
+ }
+]
