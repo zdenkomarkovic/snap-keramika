@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Fraunces, Inter } from "next/font/google";
+import Script from "next/script";
+import { ConversionTracker } from "@/components/seo/ConversionTracker";
 import "./globals.css";
 import { SITE_NAME, SITE_URL } from "@/lib/constants";
 import { Header } from "@/components/layout/Header";
@@ -46,6 +48,17 @@ export default function RootLayout({
   return (
     <html lang="sr" className={`${inter.variable} ${fraunces.variable}`}>
       <body>
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=AW-18611186061"
+          strategy="afterInteractive"
+        />
+        <Script id="gtag-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window.gtag = gtag;
+gtag('js', new Date());
+gtag('config', 'AW-18611186061');`}
+        </Script>
         <JsonLd
           data={{
             "@context": "https://schema.org",
@@ -82,6 +95,7 @@ export default function RootLayout({
             sameAs: [CONTACT.facebook, CONTACT.instagram],
           }}
         />
+        <ConversionTracker />
         <Header />
         {children}
         <Footer />
