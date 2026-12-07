@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 const SEND_TO = "AW-18611186061/NPZhCPiXuscdEI3TwKpF";
-const CONTACT_LINK = /^(tel:|viber:|https?:\/\/(wa\.me|api\.whatsapp\.com|wa\.link)\/)/i;
+const CONTACT_LINK = /^(tel:|mailto:|viber:|https?:\/\/(wa\.me|api\.whatsapp\.com|wa\.link)\/)/i;
 
 type Gtag = (...args: unknown[]) => void;
 

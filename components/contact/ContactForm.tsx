@@ -28,6 +28,11 @@ export function ContactForm({ defaultService }: { defaultService?: string }) {
       if (!res.ok) throw new Error(json.error ?? "Slanje nije uspelo.");
       form.reset();
       setStatus("ok");
+      (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.(
+        "event",
+        "conversion",
+        { send_to: "AW-18611186061/EJxrCMeDvscdEI3TwKpF" },
+      );
     } catch (err) {
       setError(err instanceof Error ? err.message : "Slanje nije uspelo.");
       setStatus("error");
